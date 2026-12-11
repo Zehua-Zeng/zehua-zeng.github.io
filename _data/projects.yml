@@ -17,7 +17,7 @@
 - title: Electra
   url: https://zehua-zeng.github.io/electra/
   image: electra.avif
-  description: An LLM agent that turns the ASAP7 design rule manual into rule cards to browse and question, for engineers learning basic layout designs and exploring the open PDK. Gemini reads an index of all 201 rules, calls a lookup tool and cites each rule; values come only from the manual, examples are KLayout-checked, and an eval and test loop guards every change.
+  description: "An LLM assistant for the ASAP7 7 nm design rule manual, for engineers learning layout design and exploring the open PDK. Beyond pass/fail DRC, it measures yield risk in all 188 DRC-clean library cells: DFM soft rules from the literature flag spots that only just meet a rule, alongside critical area, rare patterns and local density. Rules are checked by KLayout and an independent logic-based (ASP) verifier, and values come only from the manual. A Gemini chat explains any rule, violation or metric, cites its sources, and is guarded by an eval and CI."
   highlight: 1
 
 - title: Altair LLM
