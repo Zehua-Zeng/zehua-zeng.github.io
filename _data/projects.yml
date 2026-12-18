@@ -23,7 +23,7 @@
 - title: Pleione
   url: https://zehua-zeng.github.io/pleione/
   image: pleione.avif
-  description: An interactive guide to how chips are designed and made. Explore eight levels from wafer to polygon, follow the flow from process to packaged chip, and see how silicon feedback differs between integrated (IDM) and fabless companies.
+  description: An interactive guide to how chips are designed and made. Scroll from a whole wafer down to a single polygon, explore the eight levels in between, follow the flow from process to packaged chip, and compare silicon feedback in integrated (IDM) and fabless companies.
   highlight: 2
 
 - title: Altair LLM
